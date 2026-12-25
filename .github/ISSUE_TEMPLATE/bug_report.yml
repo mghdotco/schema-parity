@@ -1,0 +1,17 @@
+name: Bug report
+description: Report a parity mismatch false positive, graph error, or crash.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: sample
+    attributes:
+      label: Minimal HTML + JSON-LD sample
+      render: html
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual output
+    validations:
+      required: true

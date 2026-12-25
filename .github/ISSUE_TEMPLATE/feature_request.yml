@@ -1,0 +1,10 @@
+name: Feature or Schema.org rule request
+description: Suggest support for a new Schema.org type, parity matcher, or output format.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Schema.org type or parity check
+    validations:
+      required: true

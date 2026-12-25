@@ -1,0 +1,57 @@
+{
+  "name": "schema-parity",
+  "version": "1.0.0",
+  "description": "Zero-dependency JSON-LD Schema.org vs visible HTML content parity checker, @graph/@id entity integrity analyzer, interactive SVG graph report, and CI regression diff tool.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "bin": {
+    "schema-parity": "./bin/schema-parity.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "demo": "node ./bin/schema-parity.js demo",
+    "check": "node --test && node ./bin/schema-parity.js --strict examples/clean-product.html"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "keywords": [
+    "schema-org",
+    "json-ld",
+    "structured-data",
+    "content-parity",
+    "seo",
+    "geo",
+    "aeo",
+    "ai-search",
+    "knowledge-graph",
+    "sarif",
+    "ci"
+  ],
+  "author": {
+    "name": "MGH.CO",
+    "url": "https://mghdotco.ir"
+  },
+  "homepage": "https://mghdotco.ir",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mghdotco/schema-parity.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mghdotco/schema-parity/issues"
+  },
+  "license": "MIT"
+}
